@@ -1,0 +1,17 @@
+[package]
+name = "zhipu-token-monitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+chrono = { version = "0.4.45", features = ["clock"] }
+clap = { version = "4.6.1", features = ["derive"] }
+crossterm = "0.29.0"
+ratatui = { version = "0.30.2", default-features = false, features = ["crossterm", "std", "macros"] }
+reqwest = { version = "0.13.4", default-features = false, features = ["rustls", "json"] }
+rpassword = "7.5.4"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+tokio = { version = "1.52.3", features = ["full"] }
+unicode-width = "0.2.2"
